@@ -8,7 +8,12 @@ It uses Python, Pandas, Streamlit and Groq AI to generate simple crop advisories
 
 
 
-https://github.com/user-attachments/assets/fa949f9d-0900-4374-9f92-1925135409a7
+
+
+https://github.com/user-attachments/assets/af8426f1-8193-4aac-b947-011a8c5d5589
+
+
+
 
 
 
